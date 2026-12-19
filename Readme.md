@@ -138,7 +138,8 @@ streamlit run app.py
 ### (i) Extract the dataset
 The raw CSV is gitignored, so extract it from the zip archive in the project root and also delete the pre-trained model (`neuro_rf_pipeline`):
 Confirm that `alzheimers_disease_rawdata(33cols).csv` sits in the same folder as `Spark.ipynb`.
---> Repeat first two steps from option 1.
+
+#### --> Repeat first two steps from option 1.
 
 ### (ii). Run the notebook (`Spark.ipynb`)
 1. Open `Spark.ipynb` in VS Code (or Jupyter).
